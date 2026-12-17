@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Algo>
+  <description texte="Calcul de moyenne de trois notes" courant="VARIABLES" />
+  <fonction fctcode="" fctetat="inactif" />
+  <repere repetat="inactif" repcode="-10#10#-10#10#2#2" />
+  <item algoitem="VARIABLES" code="100#declarationsvariables">
+    <item algoitem="a EST_DU_TYPE NOMBRE" code="1#NOMBRE#a" />
+    <item algoitem="b EST_DU_TYPE NOMBRE" code="1#NOMBRE#b" />
+    <item algoitem="c EST_DU_TYPE NOMBRE" code="1#NOMBRE#c" />
+    <item algoitem="m EST_DU_TYPE NOMBRE" code="1#NOMBRE#m" />
+  </item>
+  <item algoitem="DEBUT_ALGORITHME" code="101#debutalgo">
+    <item algoitem="AFFICHER &quot;Calcul de moyenne sur 20&quot;" code="4#Calcul de moyenne sur 20#1" />
+    <item algoitem="AFFICHER &quot;Entrer la note a&quot;" code="4#Entrer la note a#1" />
+    <item algoitem="LIRE a" code="2#a#pasliste" />
+    <item algoitem="AFFICHER &quot;Entrer la note b&quot;" code="4#Entrer la note b#1" />
+    <item algoitem="LIRE b" code="2#b#pasliste" />
+    <item algoitem="AFFICHER &quot;Entrer la note c&quot;" code="4#Entrer la note c#1" />
+    <item algoitem="LIRE c" code="2#c#pasliste" />
+  </item>
+  <item algoitem="FIN_ALGORITHME" code="102#finalgo" />
+</Algo>
