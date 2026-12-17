@@ -17,6 +17,9 @@
     <item algoitem="LIRE b" code="2#b#pasliste" />
     <item algoitem="AFFICHER &quot;Entrer la note c&quot;" code="4#Entrer la note c#1" />
     <item algoitem="LIRE c" code="2#c#pasliste" />
+    <item algoitem="m PREND_LA_VALEUR (a+b+c)/3" code="5#m#(a+b+c)/3#pasliste" />
+    <item algoitem="AFFICHER &quot;Moyenne :&quot;" code="4#Moyenne :#1" />
+    <item algoitem="AFFICHER m" code="3#m#1#pasliste" />
   </item>
   <item algoitem="FIN_ALGORITHME" code="102#finalgo" />
 </Algo>
