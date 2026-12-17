@@ -20,6 +20,16 @@
     <item algoitem="m PREND_LA_VALEUR (a+b+c)/3" code="5#m#(a+b+c)/3#pasliste" />
     <item algoitem="AFFICHER &quot;Moyenne :&quot;" code="4#Moyenne :#1" />
     <item algoitem="AFFICHER m" code="3#m#1#pasliste" />
+    <item algoitem="SI (m&gt;=10) ALORS" code="6#m&gt;=10">
+      <item algoitem="DEBUT_SI" code="7#debutsi" />
+      <item algoitem="AFFICHER &quot;Admis&quot;" code="4#Admis#1" />
+      <item algoitem="FIN_SI" code="8#finsi" />
+      <item algoitem="SINON" code="9#sinon">
+        <item algoitem="DEBUT_SINON" code="10#debutsinon" />
+        <item algoitem="AFFICHER &quot;Non admis&quot;" code="4#Non admis#1" />
+        <item algoitem="FIN_SINON" code="11#finsinon" />
+      </item>
+    </item>
   </item>
   <item algoitem="FIN_ALGORITHME" code="102#finalgo" />
 </Algo>
